@@ -1,0 +1,5 @@
+['remote "origin"']
+    url = s3://dvc
+    endpointurl = https://dagshub.com/estesoymio/ml-pipeline1.s3
+    access_key_id = 1cf0ea5c32cb3e1286491177eab41a7ed31d002f
+    secret_access_key = 1cf0ea5c32cb3e1286491177eab41a7ed31d002f
